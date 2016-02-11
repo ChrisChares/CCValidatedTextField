@@ -26,6 +26,6 @@ If you want to check if a textfield is currently valid (before submitting a form
 
 
 ##Installation##
-Cocoapods
+CocoaPods
 
     pod 'CCValidatedTextField', '~> 1.0.1'
