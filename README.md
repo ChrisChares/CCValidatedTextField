@@ -1,3 +1,5 @@
+
+
 CCValidatedTextField
 ====================
 
@@ -19,7 +21,7 @@ Easy block based methods with the opportunity for full customization
       }
     };
 
-If you want to check if a textfield is currently valid (before submitting a form, for example), simply check CCTextField's .valid property
+If you want to check if a textfield is currently valid (before submitting a form, for example), simply check CCValidatedTextField's .valid property
 
     BOOL fieldIsInValidState = _emailField.valid;
 
